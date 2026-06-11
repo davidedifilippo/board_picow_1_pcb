@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Raspberry_Pi_Pico_W_Kicad_Files-main")(type "KiCad")(uri "${KIPRJMOD}/Raspberry_Pi_Pico_W_Kicad_Files-main/Raspberry_Pi_Pico_W_Kicad_Files-main")(options "")(descr ""))
+  (lib (name "PCF8574ANE4")(type "KiCad")(uri "${KIPRJMOD}/PCF8574ANE4")(options "")(descr ""))
+  (lib (name "RC1602B-BIW-CSV")(type "KiCad")(uri "${KIPRJMOD}/RC1602B-BIW-CSV")(options "")(descr ""))
+)

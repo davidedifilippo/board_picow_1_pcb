@@ -1,0 +1,22 @@
+# Specifiche utente
+telemetria_remota_picow_2024-backups/
+Fabbricazione/
+pcf8574.pdf
+
+# File di sistema macOS
+.DS_Store
+
+# File temporanei e di cache di KiCad
+fp-info-cache
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.lck
+
+# Report e log
+*.rpt
+*.log
+
+# Cartelle locali (es. VS Code history)
+.history/
